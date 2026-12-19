@@ -1,0 +1,10 @@
+{
+  "name": "My Vault Kit",
+  "short_name": "Vault Kit",
+  "description": "Privacy-first PDF, image, text and developer tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f"
+}
